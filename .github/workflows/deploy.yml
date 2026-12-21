@@ -8,8 +8,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: "pages"
@@ -35,30 +33,19 @@ jobs:
       - name: Build MkDocs site
         run: mkdocs build
 
-      - name: Upload build artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: build-artifact
-          path: './site'
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Download build artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: build-artifact
-          path: './site'
-
-      - name: Upload pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: './site'
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      # Artifact uploads are banned (owner order 2026-12-21), including
+      # the Pages variant. Publish by force-pushing the built site as a
+      # single orphan commit on the gh-pages branch; Pages serves that branch.
+      - name: Publish to gh-pages branch
+        env:
+          GH_TOKEN: ${ github.token }
+        run: |
+          set -eu
+          touch site/.nojekyll
+          cd site
+          git init -q -b gh-pages
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -A -f
+          git commit -q -m "Publish Pages site from ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/gh-pages
