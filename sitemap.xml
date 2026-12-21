@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://asopitech.github.io/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/adoption/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/adoption/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/adoption/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/architecture/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/architecture/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/architecture/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/comparisons/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/comparisons/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/comparisons/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/compilation-and-ffi/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/compilation-and-ffi/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/compilation-and-ffi/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/design-and-safety/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/design-and-safety/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/design-and-safety/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/expressiveness-and-macros/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/expressiveness-and-macros/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/expressiveness-and-macros/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/getting-started/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/gpu-and-llm/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/gpu-and-llm/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/gpu-and-llm/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/gui/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/gui/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/gui/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/guide-scope/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/guide-scope/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/guide-scope/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/javascript-backend/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/javascript-backend/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/javascript-backend/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/javascript-engines/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/javascript-engines/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/javascript-engines/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/language-basics/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/language-basics/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/language-basics/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/nim-projects/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/nim-projects/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/nim-projects/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/runtime-and-tooling/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/runtime-and-tooling/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/runtime-and-tooling/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/types-and-memory/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/types-and-memory/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/types-and-memory/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/nim/wasm-and-moonbit/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/wasm-and-moonbit/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/wasm-and-moonbit/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/adoption/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/adoption/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/adoption/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/architecture/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/architecture/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/architecture/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/comparisons/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/comparisons/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/comparisons/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/compilation-and-ffi/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/compilation-and-ffi/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/compilation-and-ffi/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/design-and-safety/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/design-and-safety/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/design-and-safety/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/expressiveness-and-macros/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/expressiveness-and-macros/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/expressiveness-and-macros/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/getting-started/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/gpu-and-llm/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/gpu-and-llm/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/gpu-and-llm/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/gui/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/gui/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/gui/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/guide-scope/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/guide-scope/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/guide-scope/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/javascript-backend/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/javascript-backend/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/javascript-backend/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/javascript-engines/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/javascript-engines/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/javascript-engines/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/language-basics/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/language-basics/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/language-basics/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/nim-projects/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/nim-projects/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/nim-projects/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/runtime-and-tooling/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/runtime-and-tooling/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/runtime-and-tooling/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/types-and-memory/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/types-and-memory/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/types-and-memory/"/>
+    </url>
+    <url>
+        <loc>https://asopitech.github.io/ja/nim/wasm-and-moonbit/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="https://asopitech.github.io/ja/nim/wasm-and-moonbit/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://asopitech.github.io/nim/wasm-and-moonbit/"/>
+    </url>
+</urlset>
